@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Про JavaScript - Лабораторія</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        /* Унікальні стилі для сторінки про JS */
+        .js-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .js-logo {
+            background: #f7df1e;
+            color: #000;
+            display: inline-block;
+            padding: 10px 20px;
+            font-size: 3em;
+            font-weight: bold;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 20px rgba(247, 223, 30, 0.3);
+        }
+
+        .concept-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid #f7df1e;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+            transition: 0.3s;
+        }
+
+        .concept-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateX(10px);
+        }
+
+        .js-code-example {
+            background: #1e1e1e;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            color: #00f2fe;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: #f7df1e;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="../index_menu.html">Головна</a>
+    </nav>
+</header>
+
+<main>
+    <section class="js-header">
+        <div class="js-logo">JS</div>
+        <h1>Мова, що оживляє інтернет</h1>
+    </section>
+
+    <section class="content-body">
+        <p><strong>JavaScript</strong> — це найпопулярніша мова програмування у світі. Спочатку створена лише для того, щоб робити форми на сайтах "живими", сьогодні вона керує складними веб-додатками, серверами та навіть роботами.</p>
+
+        <div class="concept-card">
+            <h3>🎭 Інтерактивність</h3>
+            <p>JS дозволяє сторінці реагувати на ваші дії: кліки, рухи миші або натискання клавіш (як-от пауза відео у нашому плеєрі).</p>
+        </div>
+
+        <div class="concept-card">
+            <h3>🏗️ DOM-маніпуляції</h3>
+            <p>За допомогою JavaScript можна змінювати будь-яку частину сторінки без її перезавантаження. Наприклад, змінити текст або колір кнопки миттєво.</p>
+        </div>
+
+        <h3>Приклад простого коду:</h3>
+        <div class="js-code-example">
+            // Це виведе повідомлення у ваш браузер<br>
+            alert("Вітаємо у Лабораторії JavaScript!");
+        </div>
+
+        <div class="concept-card" style="border-left-color: #7000ff;">
+            <h3>🛠️ Популярні фреймворки</h3>
+            <p>Сучасний JS — це не тільки чистий код, а й потужні інструменти, такі як <strong>React, Vue та Angular</strong>, які допомагають створювати сайти швидше.</p>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Лабораторія JavaScript. Знання — це сила.</p>
+</footer>
+
+</body>
+</html>
